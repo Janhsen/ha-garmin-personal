@@ -431,7 +431,9 @@
           "negative_not_restorative": "Negative: not restorative",
           "negative_long_but_not_restorative": "Negative: long but not restorative",
           "negative_long_but_poor_quality": "Negative: long but poor quality",
-          "negative_short_and_nonrecovering": "Negative: short and non-recovering"
+          "negative_short_and_nonrecovering": "Negative: short and non-recovering",
+          "negative_long_but_not_enough_rem": "Negative: long but not enough REM",
+          "positive_long_and_calm": "Positive: long and calm"
         }
       },
       "sleep_insight": {
@@ -445,6 +447,7 @@
           "negative_strenuous_exercise": "Negative: strenuous exercise",
           "negative_late_strenuous_exercise": "Negative: late strenuous exercise",
           "negative_acclimatization_in_progress": "Negative: acclimatization in progress",
+          "negative_late_bed_time": "Negative: late bed time",
           "negative_stressful_day": "Negative: stressful day",
           "negative_highly_stressful_day": "Negative: highly stressful day",
           "none": "None"
@@ -484,7 +487,8 @@
           "stress_neg_good_or_worse_sleep_stressful_day": "Stress negative: good or worse sleep, stressful day",
           "stress_neg_poor_sleep_very_stressful_day": "Stress negative: poor sleep, very stressful day",
           "mod_exercise_neg_fair_sleep_vigorous_close_bed": "Moderate exercise negative: fair sleep, vigorous close to bedtime",
-          "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negative: good or fair sleep, stressful evening"
+          "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negative: good or fair sleep, stressful evening",
+          "rhythm_pos_good_sleep_good_timing": "Rhythm positive: good sleep, good timing"
         }
       },
       "sleep_alignment": {
@@ -528,6 +532,7 @@
           "hrv_balanced_6": "Balanced: 6",
           "hrv_balanced_7": "Balanced: 7",
           "hrv_balanced_8": "Balanced: 8",
+          "hrv_unbalanced_7": "Unbalanced: 7",
           "hrv_unbalanced_10": "Unbalanced: 10",
           "hrv_unbalanced_11": "Unbalanced: 11",
           "hrv_unbalanced_12": "Unbalanced: 12",

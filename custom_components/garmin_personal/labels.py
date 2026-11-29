@@ -39,6 +39,8 @@ LABELS: dict[str, dict[str, tuple[str, str]]] = {
         "negative_long_but_not_restorative": ("Negative: long but not restorative", "Negativ: lang, aber nicht erholsam"),
         "negative_long_but_poor_quality": ("Negative: long but poor quality", "Negativ: lang, aber schlechte Qualität"),
         "negative_short_and_nonrecovering": ("Negative: short and non-recovering", "Negativ: kurz und nicht erholsam"),
+        "negative_long_but_not_enough_rem": ("Negative: long but not enough REM", "Negativ: lang, aber zu wenig REM-Schlaf"),
+        "positive_long_and_calm": ("Positive: long and calm", "Positiv: lang und ruhig"),
     },
     "sleep_insight": {
         "positive_restful_day": ("Positive: restful day", "Positiv: erholsamer Tag"),
@@ -49,6 +51,7 @@ LABELS: dict[str, dict[str, tuple[str, str]]] = {
         "negative_strenuous_exercise": ("Negative: strenuous exercise", "Negativ: anstrengendes Training"),
         "negative_late_strenuous_exercise": ("Negative: late strenuous exercise", "Negativ: spätes anstrengendes Training"),
         "negative_acclimatization_in_progress": ("Negative: acclimatization in progress", "Negativ: Akklimatisierung läuft"),
+        "negative_late_bed_time": ("Negative: late bed time", "Negativ: späte Schlafenszeit"),
         "negative_stressful_day": ("Negative: stressful day", "Negativ: stressiger Tag"),
         "negative_highly_stressful_day": ("Negative: highly stressful day", "Negativ: sehr stressiger Tag"),
         "none": ("None", "Kein Einblick"),
@@ -56,7 +59,7 @@ LABELS: dict[str, dict[str, tuple[str, str]]] = {
     "hrv_feedback": {
         # Numbered text variants of Garmin's app; only the number is shown, never a meaning.
         **{f"hrv_balanced_{n}": (f"Balanced: {n}", f"Ausgeglichen: {n}") for n in (2, 3, 4, 5, 6, 7, 8)},
-        **{f"hrv_unbalanced_{n}": (f"Unbalanced: {n}", f"Unausgeglichen: {n}") for n in (10, 11, 12)},
+        **{f"hrv_unbalanced_{n}": (f"Unbalanced: {n}", f"Unausgeglichen: {n}") for n in (7, 10, 11, 12)},
         **{f"hrv_low_{n}": (f"Low: {n}", f"Niedrig: {n}") for n in (3, 4, 5, 6, 7)},
         "onboarding_1": ("Setup phase: 1", "Einführung: 1"),
     },
@@ -160,6 +163,7 @@ _CONTEXT = {
     "STRESSFUL_EVENING": ("stressful evening", "stressiger Abend"),
     "MODERATE_DURING_DAY_OUTDOOR": ("moderate outdoors during the day", "moderat draußen im Tagesverlauf"),
     "MOD_TO_VIG_DURING_DAY_OUTDOOR": ("moderate to vigorous outdoors during the day", "moderat bis intensiv draußen im Tagesverlauf"),
+    "GOOD_TIMING": ("good timing", "guter Zeitpunkt"),
     "EXCELLENT_TIMING": ("excellent timing", "ausgezeichneter Zeitpunkt"),
     "RELAX_CLOSE_BED": ("relaxing close to bedtime", "entspannt kurz vor dem Schlafen"),
 }
@@ -180,6 +184,7 @@ _SEEN_PERSONAL = [
     "MOD_EXERCISE_POS_EXCELLENT_OR_GOOD_SLEEP_RELAX_CLOSE_BED", "RHYTHM_POS_GOOD_SLEEP_EXCELLENT_TIMING",
     "STRESS_NEG_GOOD_OR_WORSE_SLEEP_STRESSFUL_DAY", "STRESS_NEG_POOR_SLEEP_VERY_STRESSFUL_DAY",
     "MOD_EXERCISE_NEG_FAIR_SLEEP_VIGOROUS_CLOSE_BED", "STRESS_NEG_GOOD_OR_FAIR_SLEEP_STRESSFUL_EVENING",
+    "RHYTHM_POS_GOOD_SLEEP_GOOD_TIMING",
 ]
 
 

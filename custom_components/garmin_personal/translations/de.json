@@ -431,7 +431,9 @@
           "negative_not_restorative": "Negativ: nicht erholsam",
           "negative_long_but_not_restorative": "Negativ: lang, aber nicht erholsam",
           "negative_long_but_poor_quality": "Negativ: lang, aber schlechte Qualität",
-          "negative_short_and_nonrecovering": "Negativ: kurz und nicht erholsam"
+          "negative_short_and_nonrecovering": "Negativ: kurz und nicht erholsam",
+          "negative_long_but_not_enough_rem": "Negativ: lang, aber zu wenig REM-Schlaf",
+          "positive_long_and_calm": "Positiv: lang und ruhig"
         }
       },
       "sleep_insight": {
@@ -445,6 +447,7 @@
           "negative_strenuous_exercise": "Negativ: anstrengendes Training",
           "negative_late_strenuous_exercise": "Negativ: spätes anstrengendes Training",
           "negative_acclimatization_in_progress": "Negativ: Akklimatisierung läuft",
+          "negative_late_bed_time": "Negativ: späte Schlafenszeit",
           "negative_stressful_day": "Negativ: stressiger Tag",
           "negative_highly_stressful_day": "Negativ: sehr stressiger Tag",
           "none": "Kein Einblick"
@@ -484,7 +487,8 @@
           "stress_neg_good_or_worse_sleep_stressful_day": "Stress negativ: guter oder schlechterer Schlaf, stressiger Tag",
           "stress_neg_poor_sleep_very_stressful_day": "Stress negativ: schlechter Schlaf, sehr stressiger Tag",
           "mod_exercise_neg_fair_sleep_vigorous_close_bed": "Moderates Training negativ: mittelmäßiger Schlaf, intensiv kurz vor dem Schlafen",
-          "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negativ: guter oder mittelmäßiger Schlaf, stressiger Abend"
+          "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negativ: guter oder mittelmäßiger Schlaf, stressiger Abend",
+          "rhythm_pos_good_sleep_good_timing": "Rhythmus positiv: guter Schlaf, guter Zeitpunkt"
         }
       },
       "sleep_alignment": {
@@ -528,6 +532,7 @@
           "hrv_balanced_6": "Ausgeglichen: 6",
           "hrv_balanced_7": "Ausgeglichen: 7",
           "hrv_balanced_8": "Ausgeglichen: 8",
+          "hrv_unbalanced_7": "Unausgeglichen: 7",
           "hrv_unbalanced_10": "Unausgeglichen: 10",
           "hrv_unbalanced_11": "Unausgeglichen: 11",
           "hrv_unbalanced_12": "Unausgeglichen: 12",
