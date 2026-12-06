@@ -29,7 +29,6 @@
 "[].highestRespirationValue",
 "[].highestSpO2Value",
 "[].id",
-"[].kidSleepNote",
 "[].lightSleepSeconds",
 "[].lowestRespirationValue",
 "[].lowestSpO2Value",
@@ -50,7 +49,6 @@
 "[].nextSleepNeed.timestampGmt",
 "[].nextSleepNeed.trainingFeedback",
 "[].nextSleepNeed.userProfilePk",
-"[].numberOfEventsBelowThreshold",
 "[].remSleepSeconds",
 "[].retro",
 "[].sleepAlignment",
@@ -135,8 +133,6 @@
 "[].sleepVersion",
 "[].sleepWindowConfirmationType",
 "[].sleepWindowConfirmed",
-"[].spo2Threshold",
 "[].unmeasurableSleepSeconds",
-"[].userNote",
 "[].userProfilePK"
 ]
