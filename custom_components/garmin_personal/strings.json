@@ -322,6 +322,7 @@
       "nap_feedback": {
         "name": "Nap feedback",
         "state": {
+          "late_timing_ideal_duration_low_need": "Late timing, ideal duration, low need",
           "long_duration_low_need": "Long duration, low need",
           "ideal_timing_ideal_duration_low_need": "Ideal timing, ideal duration, low need"
         }
@@ -450,6 +451,7 @@
           "negative_late_bed_time": "Negative: late bed time",
           "negative_stressful_day": "Negative: stressful day",
           "negative_highly_stressful_day": "Negative: highly stressful day",
+          "negative_late_exercise": "Negative: late exercise",
           "none": "None"
         }
       },
@@ -487,6 +489,7 @@
           "stress_neg_good_or_worse_sleep_stressful_day": "Stress negative: good or worse sleep, stressful day",
           "stress_neg_poor_sleep_very_stressful_day": "Stress negative: poor sleep, very stressful day",
           "mod_exercise_neg_fair_sleep_vigorous_close_bed": "Moderate exercise negative: fair sleep, vigorous close to bedtime",
+          "mod_exercise_neg_fair_sleep_moderate_close_bed": "Moderate exercise negative: fair sleep, moderate close to bedtime",
           "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negative: good or fair sleep, stressful evening",
           "rhythm_pos_good_sleep_good_timing": "Rhythm positive: good sleep, good timing"
         }
@@ -525,6 +528,7 @@
       "hrv_feedback": {
         "name": "HRV feedback",
         "state": {
+          "hrv_balanced_1": "Balanced: 1",
           "hrv_balanced_2": "Balanced: 2",
           "hrv_balanced_3": "Balanced: 3",
           "hrv_balanced_4": "Balanced: 4",
@@ -533,6 +537,7 @@
           "hrv_balanced_7": "Balanced: 7",
           "hrv_balanced_8": "Balanced: 8",
           "hrv_unbalanced_7": "Unbalanced: 7",
+          "hrv_unbalanced_9": "Unbalanced: 9",
           "hrv_unbalanced_10": "Unbalanced: 10",
           "hrv_unbalanced_11": "Unbalanced: 11",
           "hrv_unbalanced_12": "Unbalanced: 12",

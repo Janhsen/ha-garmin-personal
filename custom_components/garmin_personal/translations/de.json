@@ -322,6 +322,7 @@
       "nap_feedback": {
         "name": "Nickerchen-Feedback",
         "state": {
+          "late_timing_ideal_duration_low_need": "Späte Zeit, ideale Dauer, geringer Bedarf",
           "long_duration_low_need": "Lange Dauer, geringer Bedarf",
           "ideal_timing_ideal_duration_low_need": "Ideale Zeit, ideale Dauer, geringer Bedarf"
         }
@@ -450,6 +451,7 @@
           "negative_late_bed_time": "Negativ: späte Schlafenszeit",
           "negative_stressful_day": "Negativ: stressiger Tag",
           "negative_highly_stressful_day": "Negativ: sehr stressiger Tag",
+          "negative_late_exercise": "Negativ: spätes Training",
           "none": "Kein Einblick"
         }
       },
@@ -487,6 +489,7 @@
           "stress_neg_good_or_worse_sleep_stressful_day": "Stress negativ: guter oder schlechterer Schlaf, stressiger Tag",
           "stress_neg_poor_sleep_very_stressful_day": "Stress negativ: schlechter Schlaf, sehr stressiger Tag",
           "mod_exercise_neg_fair_sleep_vigorous_close_bed": "Moderates Training negativ: mittelmäßiger Schlaf, intensiv kurz vor dem Schlafen",
+          "mod_exercise_neg_fair_sleep_moderate_close_bed": "Moderates Training negativ: mittelmäßiger Schlaf, moderat kurz vor dem Schlafen",
           "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negativ: guter oder mittelmäßiger Schlaf, stressiger Abend",
           "rhythm_pos_good_sleep_good_timing": "Rhythmus positiv: guter Schlaf, guter Zeitpunkt"
         }
@@ -525,6 +528,7 @@
       "hrv_feedback": {
         "name": "HRV-Feedback",
         "state": {
+          "hrv_balanced_1": "Ausgeglichen: 1",
           "hrv_balanced_2": "Ausgeglichen: 2",
           "hrv_balanced_3": "Ausgeglichen: 3",
           "hrv_balanced_4": "Ausgeglichen: 4",
@@ -533,6 +537,7 @@
           "hrv_balanced_7": "Ausgeglichen: 7",
           "hrv_balanced_8": "Ausgeglichen: 8",
           "hrv_unbalanced_7": "Unausgeglichen: 7",
+          "hrv_unbalanced_9": "Unausgeglichen: 9",
           "hrv_unbalanced_10": "Unausgeglichen: 10",
           "hrv_unbalanced_11": "Unausgeglichen: 11",
           "hrv_unbalanced_12": "Unausgeglichen: 12",
