@@ -3,6 +3,11 @@
 All notable changes to the Garmin Connect Personal API integration. Versions follow `manifest.json`;
 each GitHub release shows the matching section.
 
+## 0.5.16
+
+### Added
+- Translations for further keys Garmin now delivers: sleep feedback and personal sleep insight (literal wording of the key).
+
 ## 0.5.15
 
 ### Added

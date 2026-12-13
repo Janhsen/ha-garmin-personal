@@ -425,6 +425,7 @@
           "positive_optimal_structure": "Positiv: optimale Struktur",
           "negative_discontinuous": "Negativ: unterbrochen",
           "negative_light": "Negativ: leicht",
+          "negative_poor_structure": "Negativ: schlecht strukturiert",
           "negative_short_and_poor_structure": "Negativ: kurz und schlecht strukturiert",
           "negative_not_enough_rem": "Negativ: zu wenig REM-Schlaf",
           "positive_deep": "Positiv: tief",
@@ -491,7 +492,9 @@
           "mod_exercise_neg_fair_sleep_vigorous_close_bed": "Moderates Training negativ: mittelmäßiger Schlaf, intensiv kurz vor dem Schlafen",
           "mod_exercise_neg_fair_sleep_moderate_close_bed": "Moderates Training negativ: mittelmäßiger Schlaf, moderat kurz vor dem Schlafen",
           "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negativ: guter oder mittelmäßiger Schlaf, stressiger Abend",
-          "rhythm_pos_good_sleep_good_timing": "Rhythmus positiv: guter Schlaf, guter Zeitpunkt"
+          "rhythm_pos_good_sleep_good_timing": "Rhythmus positiv: guter Schlaf, guter Zeitpunkt",
+          "altitude_neg_good_or_fair_sleep": "Höhenlage negativ: guter oder mittelmäßiger Schlaf",
+          "altitude_pos_excellent_or_good_sleep": "Höhenlage positiv: ausgezeichneter oder guter Schlaf"
         }
       },
       "sleep_alignment": {

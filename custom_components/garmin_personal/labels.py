@@ -31,6 +31,7 @@ LABELS: dict[str, dict[str, tuple[str, str]]] = {
         "positive_optimal_structure": ("Positive: optimal structure", "Positiv: optimale Struktur"),
         "negative_discontinuous": ("Negative: discontinuous", "Negativ: unterbrochen"),
         "negative_light": ("Negative: light", "Negativ: leicht"),
+        "negative_poor_structure": ("Negative: poor structure", "Negativ: schlecht strukturiert"),
         "negative_short_and_poor_structure": ("Negative: short and poor structure", "Negativ: kurz und schlecht strukturiert"),
         "negative_not_enough_rem": ("Negative: not enough REM", "Negativ: zu wenig REM-Schlaf"),
         "positive_deep": ("Positive: deep", "Positiv: tief"),
@@ -187,6 +188,7 @@ _SEEN_PERSONAL = [
     "STRESS_NEG_GOOD_OR_WORSE_SLEEP_STRESSFUL_DAY", "STRESS_NEG_POOR_SLEEP_VERY_STRESSFUL_DAY",
     "MOD_EXERCISE_NEG_FAIR_SLEEP_VIGOROUS_CLOSE_BED", "MOD_EXERCISE_NEG_FAIR_SLEEP_MODERATE_CLOSE_BED", "STRESS_NEG_GOOD_OR_FAIR_SLEEP_STRESSFUL_EVENING",
     "RHYTHM_POS_GOOD_SLEEP_GOOD_TIMING",
+    "ALTITUDE_NEG_GOOD_OR_FAIR_SLEEP", "ALTITUDE_POS_EXCELLENT_OR_GOOD_SLEEP",
 ]
 
 
