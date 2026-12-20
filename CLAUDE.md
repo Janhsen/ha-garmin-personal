@@ -8,9 +8,9 @@ Public Home Assistant custom integration (HACS), domain `garmin_personal`, for t
 - Before every push: search the diff and the changed files for such terms and read the result. Real API responses must be anonymised before they go into `docs/` or `tests/`.
 
 ## Layout
-- `custom_components/garmin_personal/`: `api.py` (client), `coordinator.py`, `sensor.py`, `values.py` (value extraction), `history.py` and `intraday.py` (series, hourly statistics), `stats_writer.py`, `services.py`, `config_flow.py`, `repairs.py`, `diagnostics.py`.
-- `strings.json` and `translations/{en,de}.json` are **generated** by `scripts/gen_translations.py` (run from the repo root). Do not edit them by hand; the `test_i18n_*` tests check consistency.
-- `scripts/api_fields.py`: checks for new Garmin fields; `docs/api-fields/` and `docs/garmin-personal-swagger.json` are the references.
+- `custom_components/garmin_personal/`: `api.py` (client), `coordinator.py`, `entity.py`, `sensor.py`, `binary_sensor.py`, `calendar.py`, `event.py`, `values.py` (value extraction), `labels.py`, `const.py`, `history.py` and `intraday.py` (series, hourly statistics), `stats_writer.py`, `services.py`, `config_flow.py`, `repairs.py`, `diagnostics.py`.
+- `strings.json` and `translations/{en,de}.json` are **generated** by `python3 scripts/gen_translations.py` (run from the repo root). Do not edit them by hand; the `test_i18n_*` tests check consistency.
+- `python3 scripts/api_fields.py`: checks for new Garmin fields; `docs/api-fields/` and `docs/garmin-personal-swagger.json` are the references.
 - `BACKLOG.md`: ideas and open points; move items to `CHANGELOG.md` when released.
 
 ## Rules for the code
