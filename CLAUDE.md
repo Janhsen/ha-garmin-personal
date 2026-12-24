@@ -25,6 +25,8 @@ Public Home Assistant custom integration (HACS), domain `garmin_personal`, for t
 - CI also runs `hassfest` and the HACS action (`.github/workflows/validate.yml`).
 
 ## Release
+- Every change that adds, removes or changes a sensor, service or option updates both READMEs in the same commit.
+- Icon: source `docs/icon.svg`, rendered with `rsvg-convert` to `brand/icon.png` (256) and `brand/icon@2x.png` (512).
 - Raising `version` in `custom_components/garmin_personal/manifest.json` on `main` triggers the Release workflow: lint, tests and hassfest, then a ZIP asset and a GitHub release. The release notes are taken from the matching `## X.Y.Z` section of `CHANGELOG.md`, so write that section first.
 - Docs in English (`README.md`), German version in `README.de.md`; keep both in step.
 - Force-push to this repository is allowed (maintainer decision), but ask before using it.

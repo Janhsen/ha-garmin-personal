@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<rect width="128" height="128" rx="28" fill="#1f252d"/>
+<!-- watch -->
+<path d="M46 14h36l5 24H41zM46 114h36l5-24H41z" fill="#8a8f98"/>
+<circle cx="64" cy="64" r="39" fill="#1f252d"/><circle cx="64" cy="64" r="34" fill="#fff"/>
+<rect x="99" y="58" width="7" height="12" rx="3" fill="#fff"/>
+<!-- heart rate -->
+<path d="M37 66h12l7-15 13 28 8-13h14" fill="none" stroke="#1c7ed6" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

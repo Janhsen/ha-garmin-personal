@@ -3,6 +3,11 @@
 All notable changes to the Garmin Connect Personal API integration. Versions follow `manifest.json`;
 each GitHub release shows the matching section.
 
+## 0.5.17
+
+### Changed
+- New icon: a watch with a heart rate line. No functional change.
+
 ## 0.5.16
 
 ### Added

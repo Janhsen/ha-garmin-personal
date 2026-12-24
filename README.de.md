@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Janhsen/ha-garmin-personal/main/custom_components/garmin_personal/brand/icon.png" width="96" alt="">
+
 # Garmin Connect Personal API für Home Assistant
 
 *[English version](README.md)*
