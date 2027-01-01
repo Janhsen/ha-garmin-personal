@@ -40,6 +40,7 @@ LABELS: dict[str, dict[str, tuple[str, str]]] = {
         "negative_long_but_not_restorative": ("Negative: long but not restorative", "Negativ: lang, aber nicht erholsam"),
         "negative_long_but_poor_quality": ("Negative: long but poor quality", "Negativ: lang, aber schlechte Qualität"),
         "negative_short_and_nonrecovering": ("Negative: short and non-recovering", "Negativ: kurz und nicht erholsam"),
+        "negative_long_but_light": ("Negative: long but light", "Negativ: lang, aber leicht"),
         "negative_long_but_not_enough_rem": ("Negative: long but not enough REM", "Negativ: lang, aber zu wenig REM-Schlaf"),
         "positive_long_and_calm": ("Positive: long and calm", "Positiv: lang und ruhig"),
     },
@@ -148,6 +149,7 @@ _SLEEP = {
     "FAIR_OR_POOR_SLEEP": ("fair or poor sleep", "mittelmäßiger oder schlechter Schlaf"),
     "GOOD_OR_FAIR_SLEEP": ("good or fair sleep", "guter oder mittelmäßiger Schlaf"),
     "GOOD_SLEEP": ("good sleep", "guter Schlaf"), "GOOD_OR_WORSE_SLEEP": ("good or worse sleep", "guter oder schlechterer Schlaf"),
+    "EXCELLENT_SLEEP": ("excellent sleep", "ausgezeichneter Schlaf"),
     "FAIR_SLEEP": ("fair sleep", "mittelmäßiger Schlaf"), "POOR_SLEEP": ("poor sleep", "schlechter Schlaf"),
 }
 _CONTEXT = {
@@ -188,6 +190,7 @@ _SEEN_PERSONAL = [
     "STRESS_NEG_GOOD_OR_WORSE_SLEEP_STRESSFUL_DAY", "STRESS_NEG_POOR_SLEEP_VERY_STRESSFUL_DAY",
     "MOD_EXERCISE_NEG_FAIR_SLEEP_VIGOROUS_CLOSE_BED", "MOD_EXERCISE_NEG_FAIR_SLEEP_MODERATE_CLOSE_BED", "STRESS_NEG_GOOD_OR_FAIR_SLEEP_STRESSFUL_EVENING",
     "RHYTHM_POS_GOOD_SLEEP_GOOD_TIMING",
+    "GENERAL_NEG_EXCELLENT_OR_GOOD_SLEEP", "RHYTHM_POS_EXCELLENT_SLEEP_EXCELLENT_TIMING",
     "ALTITUDE_NEG_GOOD_OR_FAIR_SLEEP", "ALTITUDE_POS_EXCELLENT_OR_GOOD_SLEEP",
 ]
 

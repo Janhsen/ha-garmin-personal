@@ -3,6 +3,11 @@
 All notable changes to the Garmin Connect Personal API integration. Versions follow `manifest.json`;
 each GitHub release shows the matching section.
 
+## 0.5.19
+
+### Added
+- Translations for three more values Garmin delivers: sleep feedback `NEGATIVE_LONG_BUT_LIGHT` and the personal sleep insights `GENERAL_NEG_EXCELLENT_OR_GOOD_SLEEP` and `RHYTHM_POS_EXCELLENT_SLEEP_EXCELLENT_TIMING` (literal translations of the key words).
+
 ## 0.5.18
 
 ### Changed

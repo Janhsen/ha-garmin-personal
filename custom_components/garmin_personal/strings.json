@@ -434,6 +434,7 @@
           "negative_long_but_not_restorative": "Negative: long but not restorative",
           "negative_long_but_poor_quality": "Negative: long but poor quality",
           "negative_short_and_nonrecovering": "Negative: short and non-recovering",
+          "negative_long_but_light": "Negative: long but light",
           "negative_long_but_not_enough_rem": "Negative: long but not enough REM",
           "positive_long_and_calm": "Positive: long and calm"
         }
@@ -493,6 +494,8 @@
           "mod_exercise_neg_fair_sleep_moderate_close_bed": "Moderate exercise negative: fair sleep, moderate close to bedtime",
           "stress_neg_good_or_fair_sleep_stressful_evening": "Stress negative: good or fair sleep, stressful evening",
           "rhythm_pos_good_sleep_good_timing": "Rhythm positive: good sleep, good timing",
+          "general_neg_excellent_or_good_sleep": "General negative: excellent or good sleep",
+          "rhythm_pos_excellent_sleep_excellent_timing": "Rhythm positive: excellent sleep, excellent timing",
           "altitude_neg_good_or_fair_sleep": "Altitude negative: good or fair sleep",
           "altitude_pos_excellent_or_good_sleep": "Altitude positive: excellent or good sleep"
         }
